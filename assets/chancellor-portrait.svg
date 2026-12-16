@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+<title id="title">Illustrated fictional university chancellor portrait</title>
+<desc id="desc">A refined editorial vector illustration of a middle-aged academic leader in a dark formal suit, set against a warm architectural background.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#4c4437"/><stop offset=".55" stop-color="#292722"/><stop offset="1" stop-color="#171717"/></linearGradient>
+  <linearGradient id="suit" x2="1" y2="1"><stop stop-color="#343638"/><stop offset="1" stop-color="#17191a"/></linearGradient>
+  <linearGradient id="skin" x2=".2" y2="1"><stop stop-color="#c98f69"/><stop offset="1" stop-color="#986347"/></linearGradient>
+  <linearGradient id="gold" x2="1"><stop stop-color="#8c6937"/><stop offset=".5" stop-color="#e0c58a"/><stop offset="1" stop-color="#9d783f"/></linearGradient>
+  <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 15H90M0 60H90" stroke="#e0c58a" stroke-opacity=".06"/><path d="M22 0V90M72 0V90" stroke="#e0c58a" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="900" height="1100" fill="url(#bg)"/>
+<rect width="900" height="1100" fill="url(#grain)"/>
+<path d="M80 0V1100M820 0V1100" stroke="#c6a15b" stroke-opacity=".23" stroke-width="2"/>
+<path d="M125 0V1100M775 0V1100" stroke="#e0c58a" stroke-opacity=".09"/>
+<path d="M0 760Q450 690 900 760V1100H0Z" fill="#181817" opacity=".55"/>
+<g opacity=".28" fill="none" stroke="#d0b47b"><path d="M590 0V430M640 0V430M690 0V430M740 0V430"/><path d="M560 115H780M560 220H780M560 325H780"/></g>
+<ellipse cx="455" cy="1080" rx="315" ry="35" fill="#0e0e0e" opacity=".55"/>
+<!-- shoulders and jacket -->
+<path d="M190 1100Q205 825 300 750Q370 704 451 704Q555 704 623 756Q710 827 728 1100Z" fill="url(#suit)"/>
+<path d="M302 758L430 900L372 1100H190Q204 843 302 758Z" fill="#303234"/>
+<path d="M600 758L472 900L530 1100H728Q709 841 600 758Z" fill="#242729"/>
+<path d="M365 745L450 902L535 745L491 1100H409Z" fill="#e7dfce"/>
+<path d="M400 760L450 888L500 760L482 1100H418Z" fill="#f0e7d6"/>
+<path d="M421 792L450 850L479 792L466 915L450 938L434 915Z" fill="#a24f32"/>
+<path d="M450 938L466 915L478 1085L450 1100L422 1085L434 915Z" fill="#bd7544"/>
+<path d="M303 758L430 900L383 948L344 862L310 1100H190Q204 843 303 758Z" fill="#202325" stroke="#6f5a3c" stroke-width="2"/>
+<path d="M598 758L472 900L517 948L558 862L610 1100H728Q709 841 598 758Z" fill="#202325" stroke="#6f5a3c" stroke-width="2"/>
+<path d="M303 758L430 900L450 869L393 736Z" fill="#3c3e3e"/>
+<path d="M598 758L472 900L450 869L508 736Z" fill="#3c3e3e"/>
+<!-- neck -->
+<path d="M389 650H511V780Q451 830 389 780Z" fill="url(#skin)"/>
+<!-- ears and face -->
+<ellipse cx="322" cy="460" rx="34" ry="58" fill="#a66f4e"/>
+<ellipse cx="578" cy="460" rx="34" ry="58" fill="#a66f4e"/>
+<path d="M327 315Q350 205 452 205Q554 205 574 315L560 535Q546 650 451 690Q356 650 340 535Z" fill="url(#skin)"/>
+<path d="M327 380Q306 252 395 201Q477 157 548 225Q599 272 576 397L558 329Q527 302 506 266Q456 322 348 327Z" fill="#272625"/>
+<path d="M334 365Q350 279 404 245Q467 211 526 250Q559 273 574 343Q544 305 516 282Q462 326 352 339Z" fill="#34302c"/>
+<path d="M365 437Q399 420 429 437" fill="none" stroke="#49352c" stroke-width="10" stroke-linecap="round"/>
+<path d="M474 437Q506 420 538 437" fill="none" stroke="#49352c" stroke-width="10" stroke-linecap="round"/>
+<path d="M372 462Q399 450 424 463" fill="none" stroke="#282522" stroke-width="7" stroke-linecap="round"/>
+<path d="M483 463Q509 450 532 462" fill="none" stroke="#282522" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="400" cy="462" rx="6" ry="8" fill="#171717"/><ellipse cx="509" cy="462" rx="6" ry="8" fill="#171717"/>
+<path d="M455 458Q440 514 451 527Q462 535 474 526" fill="none" stroke="#80543e" stroke-width="7" stroke-linecap="round"/>
+<path d="M412 571Q454 589 496 570Q479 614 452 614Q427 611 412 571Z" fill="#6c3e35"/>
+<path d="M421 575Q453 585 488 575" stroke="#e3b18d" stroke-width="4" fill="none"/>
+<path d="M350 532Q367 610 452 637Q536 611 556 531Q539 664 452 682Q365 657 350 532Z" fill="#5a3e31" opacity=".3"/>
+<path d="M351 396Q375 385 421 395M486 395Q531 383 554 397" stroke="#d8a17b" stroke-width="3" fill="none" opacity=".35"/>
+<!-- lapel accents and pocket -->
+<path d="M294 833L338 862L326 879L280 849Z" fill="url(#gold)"/>
+<path d="M607 831L568 860L580 879L621 849Z" fill="url(#gold)"/>
+<path d="M577 940H650L641 953H576Z" fill="#393a38"/>
+<path d="M613 939L629 913L646 939Z" fill="#c6a15b"/>
+<circle cx="450" cy="980" r="5" fill="#c6a15b"/>
+<path d="M125 1030H775" stroke="#c6a15b" stroke-opacity=".3"/>
+<text x="450" y="1067" text-anchor="middle" fill="#e0c58a" font-family="Georgia,serif" font-size="16" letter-spacing="7">AURELIUS  •  CHANCELLOR</text>
+</svg>
